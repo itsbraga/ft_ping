@@ -1,5 +1,7 @@
 #!/bin/bash
 
+#	Bash, not sh: exec -a is needed to run both binaries as "ping"
+#
 #	Runs ft_ping and the inetutils-2.0 reference side by side on every test
 #	case and diffs their output and exit status.
 #
