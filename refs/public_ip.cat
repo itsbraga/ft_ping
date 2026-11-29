@@ -1,6 +1,6 @@
 PING 8.8.8.8 (8.8.8.8): 56 data bytes$
-64 bytes from 8.8.8.8: icmp_seq=0 ttl=64 time=2.102 ms$
-64 bytes from 8.8.8.8: icmp_seq=1 ttl=64 time=2.695 ms$
+64 bytes from 8.8.8.8: icmp_seq=0 ttl=117 time=12.995 ms$
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=117 time=21.813 ms$
 --- 8.8.8.8 ping statistics ---$
 2 packets transmitted, 2 packets received, 0% packet loss$
-round-trip min/avg/max/stddev = 2.102/2.398/2.695/0.297 ms$
+round-trip min/avg/max/stddev = 12.995/17.404/21.813/4.409 ms$

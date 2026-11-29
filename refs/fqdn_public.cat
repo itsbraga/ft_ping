@@ -1,6 +1,6 @@
-PING google.com (172.217.22.206): 56 data bytes$
-64 bytes from 172.217.22.206: icmp_seq=0 ttl=64 time=1.734 ms$
-64 bytes from 172.217.22.206: icmp_seq=1 ttl=64 time=2.024 ms$
+PING google.com (142.251.209.142): 56 data bytes$
+64 bytes from 142.251.209.142: icmp_seq=0 ttl=115 time=13.222 ms$
+64 bytes from 142.251.209.142: icmp_seq=1 ttl=115 time=13.023 ms$
 --- google.com ping statistics ---$
 2 packets transmitted, 2 packets received, 0% packet loss$
-round-trip min/avg/max/stddev = 1.734/1.879/2.024/0.145 ms$
+round-trip min/avg/max/stddev = 13.023/13.122/13.222/0.100 ms$
